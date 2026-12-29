@@ -1,0 +1,10 @@
+{
+  "name": "Remix PrajaSetu",
+  "description": "Multilingual Telugu and English citizen helpdesk voice assistant for Andhra Pradesh government certificates, welfare schemes, pensions, public grievances, and official portals.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

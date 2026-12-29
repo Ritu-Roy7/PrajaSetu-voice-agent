@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #faf7f1;
+  --color-linen: #f2ece1;
+  --color-paper: #fffdf9;
+  --color-limestone: #e2dacb;
+  --color-limestone-dark: #d1c6b3;
+  --color-ink: #1c1917;
+  --color-stone-muted: #5f594f;
+  --color-teal-civic: #0f5257;
+  --color-teal-deep: #0b3d41;
+  --color-teal-wash: #e8f1f1;
+  --color-saffron: #c96a1b;
+  --color-saffron-deep: #a95412;
+  --color-saffron-wash: #fbf0e6;
+  --font-display: "Fraunces", "Noto Sans Telugu", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #faf7f1;
+    color: #1c1917;
+    font-family: "Plus Jakarta Sans", "Noto Sans Telugu", system-ui, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: #faf7f1;
+    color: #1c1917;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :lang(te),
+  .font-telugu {
+    font-family: "Noto Sans Telugu", "Plus Jakarta Sans", system-ui, sans-serif;
+    line-height: 1.72;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes voicePulseSlow {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.2;
+  }
+}
+
+.voice-halo-active {
+  animation: voicePulseSlow 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-halo-active {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+}
